@@ -1,0 +1,164 @@
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.exe.config
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.exe
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.pdb
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.csprojAssemblyReference.cache
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fLogin.resources
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.Properties.Resources.resources
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.csproj.GenerateResource.cache
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.exe
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.pdb
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fMain.resources
+C:\Users\PhuongDinh\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fRoomManager.resources
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.exe.config
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.exe
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.pdb
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.csprojAssemblyReference.cache
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fLogin.resources
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fMain.resources
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fRoomManager.resources
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.Properties.Resources.resources
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.csproj.GenerateResource.cache
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.exe
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.pdb
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fCustomerInfomation.resources
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fService.resources
+C:\Users\PhuongDinh\Desktop\Desktop\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fDatPhong.resources
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.exe.config
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.exe
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.pdb
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.csproj.AssemblyReference.cache
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fCustomerInfomation.resources
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fDatPhong.resources
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fLogin.resources
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fMain.resources
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fRoomManager.resources
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fService.resources
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.Properties.Resources.resources
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.csproj.GenerateResource.cache
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.csproj.CoreCompileInputs.cache
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.exe
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.pdb
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\EnvDTE.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\stdole.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.FormReport.resources
+D:\13.10.5 DCCNTT\DOTNET_WINFROM\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKh.7BBD220C.Up2Date
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.exe.config
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.exe
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.pdb
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\EnvDTE.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\stdole.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.csproj.AssemblyReference.cache
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.exe.config
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fCustomerInfomation.resources
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fDatPhong.resources
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fLogin.resources
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fMain.resources
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.FormReport.resources
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fRoomManager.resources
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.fService.resources
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.Properties.Resources.resources
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.csproj.GenerateResource.cache
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.csproj.CoreCompileInputs.cache
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKh.7BBD220C.Up2Date
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.exe
+D:\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.pdb

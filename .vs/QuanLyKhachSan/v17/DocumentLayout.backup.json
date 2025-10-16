@@ -1,0 +1,286 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QuanLyKhachSan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\formreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\formreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|d:\\quanlykhachsan\\quanlykhachsan\\dao\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\dao\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\dao\\servicedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\dao\\servicedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\dao\\roomdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\dao\\roomdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\fservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\fservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\fmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\fmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\flogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\flogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\dto\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\dto\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\dto\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\dto\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\fdatphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\fdatphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\fmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\fmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|d:\\quanlykhachsan\\quanlykhachsan\\froommanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\froommanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\fcustomerinfomation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\fcustomerinfomation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\fcustomerinfomation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\fcustomerinfomation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|D:\\QuanLyKhachSan\\quanlykhachsan\\fservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F4D04EC8-45F3-4A05-B7AB-EAD4CB7F1F48}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\fservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\DAO\\DataProvider.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\DAO\\DataProvider.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\DAO\\DataProvider.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\DAO\\DataProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T06:28:58.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "fRoomManager.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fRoomManager.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\fRoomManager.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fRoomManager.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\fRoomManager.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAE8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:29:17.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormReport.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\FormReport.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\FormReport.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\FormReport.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\FormReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:28:55.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "fMain.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fMain.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\fMain.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fMain.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\fMain.cs",
+              "ViewState": "AgIAAAsAAADAmZmZmdkhwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:28:51.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "fLogin.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fLogin.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\fLogin.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fLogin.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\fLogin.cs",
+              "ViewState": "AgIAAAMAAAAAOjMzMzMLwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:28:45.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "fDatPhong.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fDatPhong.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\fDatPhong.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fDatPhong.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\fDatPhong.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:28:33.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "fMain.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fMain.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\fMain.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fMain.cs [Design]",
+              "RelativeToolTip": "QuanLyKhachSan\\fMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T18:20:13.911Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Service.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\DTO\\Service.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\DTO\\Service.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\DTO\\Service.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\DTO\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:28:10.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\DTO\\Customer.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\DTO\\Customer.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\DTO\\Customer.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\DTO\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAgmpmZmdkhwBYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:27:45.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceDAO.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\DAO\\ServiceDAO.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\DAO\\ServiceDAO.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\DAO\\ServiceDAO.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\DAO\\ServiceDAO.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:27:15.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoomDAO.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\DAO\\RoomDAO.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\DAO\\RoomDAO.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\DAO\\RoomDAO.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\DAO\\RoomDAO.cs",
+              "ViewState": "AgIAACMAAAAAoGZmZmbWvx4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:26:58.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "fService.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fService.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\fService.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fService.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\fService.cs",
+              "ViewState": "AgIAADgAAACANTMzM7MuwFQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:21:13.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "fService.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fService.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\fService.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fService.cs [Design]",
+              "RelativeToolTip": "QuanLyKhachSan\\fService.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:21:11.364Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "fCustomerInfomation.cs",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fCustomerInfomation.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\fCustomerInfomation.cs",
+              "ToolTip": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fCustomerInfomation.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\fCustomerInfomation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGkAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T17:18:42.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "fCustomerInfomation.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyKhachSan\\QuanLyKhachSan\\fCustomerInfomation.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\fCustomerInfomation.cs",
+              "ToolTip": "D:\\13.10.5 DCCNTT\\DOTNET_WINFROM\\QuanLyKhachSan\\QuanLyKhachSan\\fCustomerInfomation.cs [Design]",
+              "RelativeToolTip": "..\\13.10.5 DCCNTT\\DOTNET_WINFROM\\QuanLyKhachSan\\QuanLyKhachSan\\fCustomerInfomation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-03T15:06:58.259Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
